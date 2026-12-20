@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:06",
+ "updated": "2026-12-21 04:28",
  "sources": [
   {
    "name": "Yahoo!ニュース 主要",
@@ -9,8 +9,8 @@
      "link": "https://news.yahoo.co.jp/pickup/6607000?source=rss"
     },
     {
-     "title": "日中韓環境相会合 協力強化で声明",
-     "link": "https://news.yahoo.co.jp/pickup/6606983?source=rss"
+     "title": "消費税減税「評価せず」50% 読売",
+     "link": "https://news.yahoo.co.jp/pickup/6606995?source=rss"
     },
     {
      "title": "バンス氏にやじ 保守層支持揺らぎ",
@@ -21,33 +21,8 @@
      "link": "https://news.yahoo.co.jp/pickup/6606990?source=rss"
     },
     {
-     "title": "市営住宅火災で9人負傷か 大阪市",
-     "link": "https://news.yahoo.co.jp/pickup/6606999?source=rss"
-    }
-   ]
-  },
-  {
-   "name": "NHKニュース",
-   "items": [
-    {
-     "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html"
-    },
-    {
-     "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html"
-    },
-    {
-     "title": "愛知県内で水難事故相次ぐ 2人死亡",
-     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html"
-    },
-    {
-     "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html"
-    },
-    {
-     "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html"
+     "title": "市営住宅火災で9人を搬送 大阪市",
+     "link": "https://news.yahoo.co.jp/pickup/6607005?source=rss"
     }
    ]
   }
