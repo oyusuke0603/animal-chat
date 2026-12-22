@@ -1,28 +1,53 @@
 {
- "updated": "2026-12-22 10:13",
+ "updated": "2026-12-22 16:49",
  "sources": [
   {
    "name": "Yahoo!ニュース 主要",
    "items": [
     {
-     "title": "陸尉死亡で実施 特別防衛監察とは",
-     "link": "https://news.yahoo.co.jp/pickup/6607133?source=rss"
+     "title": "知床沈没 被告が船体受け取り拒否",
+     "link": "https://news.yahoo.co.jp/pickup/6607195?source=rss"
     },
     {
-     "title": "安保理 暫定総長に事務次長推薦",
-     "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss"
+     "title": "今年も雨のクリスマスか 東京など",
+     "link": "https://news.yahoo.co.jp/pickup/6607190?source=rss"
     },
     {
-     "title": "ゼレンスキー大統領に政治的脅威",
-     "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss"
+     "title": "防衛相「3通で想像つきますか」",
+     "link": "https://news.yahoo.co.jp/pickup/6607183?source=rss"
     },
     {
-     "title": "スーパー玉出運営に39億円を追徴",
-     "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss"
+     "title": "児童8人殺害しようとした動機語る",
+     "link": "https://news.yahoo.co.jp/pickup/6607188?source=rss"
     },
     {
-     "title": "ランチ代「300円未満」最多 調査",
-     "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss"
+     "title": "バス内で回転ずし なぜ予約殺到",
+     "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss"
+    }
+   ]
+  },
+  {
+   "name": "NHKニュース",
+   "items": [
+    {
+     "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
+     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html"
+    },
+    {
+     "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
+     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html"
+    },
+    {
+     "title": "愛知県内で水難事故相次ぐ 2人死亡",
+     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html"
+    },
+    {
+     "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
+     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html"
+    },
+    {
+     "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
+     "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html"
     }
    ]
   }
