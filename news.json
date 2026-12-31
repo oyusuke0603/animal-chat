@@ -1,28 +1,28 @@
 {
- "updated": "2027-01-01 02:44",
+ "updated": "2027-01-01 08:16",
  "sources": [
   {
    "name": "Yahoo!ニュース 主要",
    "items": [
     {
+     "title": "天皇陛下 希望を持って歩める年に",
+     "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss"
+    },
+    {
+     "title": "逮捕の陸自OB 50人をグループ化",
+     "link": "https://news.yahoo.co.jp/pickup/6608400?source=rss"
+    },
+    {
+     "title": "三が日 北海道～北陸で大雪の恐れ",
+     "link": "https://news.yahoo.co.jp/pickup/6608399?source=rss"
+    },
+    {
      "title": "首相が年頭所感 不安を希望に変え",
      "link": "https://news.yahoo.co.jp/pickup/6608389?source=rss"
     },
     {
-     "title": "総裁選 対立候補現れるかが焦点",
-     "link": "https://news.yahoo.co.jp/pickup/6608382?source=rss"
-    },
-    {
-     "title": "元日大雪予報 鉄道フライト情報",
-     "link": "https://news.yahoo.co.jp/pickup/6608376?source=rss"
-    },
-    {
-     "title": "キューバ攻撃の根拠 証拠は乏しく",
-     "link": "https://news.yahoo.co.jp/pickup/6608377?source=rss"
-    },
-    {
-     "title": "病院内ユニクロ 想定外のニーズも",
-     "link": "https://news.yahoo.co.jp/pickup/6608372?source=rss"
+     "title": "GS待ち車列に車が追突 2人死傷",
+     "link": "https://news.yahoo.co.jp/pickup/6608394?source=rss"
     }
    ]
   },
